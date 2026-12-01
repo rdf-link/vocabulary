@@ -31,9 +31,8 @@
   ],
   "scripts": {
     "build": "tsc",
-    "build:test": "tsc -p test",
     "clean": "rm -rf ./test/dist ./dist ./node_modules",
-    "test": "npm run build && npm run build:test && node --test --experimental-test-coverage --test-reporter=spec"
+    "test": "npm run build && node --test --experimental-test-coverage --test-reporter=spec"
   },
   "devDependencies": {
     "@types/node": "^26",
