@@ -5,10 +5,18 @@
     "target": "ES2022",
     "lib": ["ES2022"],
     "module": "NodeNext",
-    "moduleResolution": "NodeNext",
-    "strict": true,
     "sourceMap": true,
-    "declaration": true
+    "declaration": true,
+    "declarationMap": true,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true
   },
   "include": ["src/mod.ts"]
 }
