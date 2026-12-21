@@ -2,11 +2,54 @@
   "name": "@rdf-link/vocabulary",
   "version": "0.10.0",
   "description": "RDF vocabularies",
-  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/mod.d.ts",
+      "default": "./dist/mod.js"
+    },
+    "./core": {
+      "types": "./dist/core/mod.d.ts",
+      "default": "./dist/core/mod.js"
+    },
+    "./ns": {
+      "types": "./dist/ns/mod.d.ts",
+      "default": "./dist/ns/mod.js"
+    },
+    "./other": {
+      "types": "./dist/other/mod.d.ts",
+      "default": "./dist/other/mod.js"
+    },
+    "./utils": {
+      "types": "./dist/utils/mod.d.ts",
+      "default": "./dist/utils/mod.js"
+    },
+    "./w3": {
+      "types": "./dist/w3/mod.d.ts",
+      "default": "./dist/w3/mod.js"
+    }
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "homepage": "https://github.com/rdf-link/vocabulary#readme",
-  "repository": "git@github.com:rdf-link/vocabulary.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rdf-link/vocabulary.git"
+  },
   "bugs": {
     "url": "https://github.com/rdf-link/vocabulary/issues"
+  },
+  "scripts": {
+    "start": "tsc --watch",
+    "build": "tsc",
+    "clean": "rm -rf ./test/dist ./dist ./node_modules",
+    "test": "tsc && tsc -p test && node --test --experimental-test-coverage --test-reporter=spec \"**/*.test.js\""
   },
   "keywords": [
     "rdf",
@@ -15,25 +58,10 @@
     "ontology",
     "semantic web"
   ],
-  "type": "module",
-  "types": "./dist/mod.d.ts",
-  "exports": {
-    ".": "./dist/mod.js",
-    "./core": "./dist/core/mod.js",
-    "./ns": "./dist/ns/mod.js",
-    "./other": "./dist/other/mod.js",
-    "./utils": "./dist/utils/mod.js",
-    "./w3": "./dist/w3/mod.js"
-  },
-  "files": [
-    "dist",
-    "src"
+  "contributors": [
+    "Matthieu Bosquet (https://github.com/matthieubosquet)"
   ],
-  "scripts": {
-    "build": "tsc",
-    "clean": "rm -rf ./test/dist ./dist ./node_modules",
-    "test": "npm run build && node --test --experimental-test-coverage --test-reporter=spec"
-  },
+  "license": "MIT",
   "devDependencies": {
     "@types/node": "^26",
     "typescript": "^7"

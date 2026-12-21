@@ -1,22 +1,26 @@
 {
   "compilerOptions": {
-    "outDir": "dist",
-    "rootDir": "src",
     "target": "ES2022",
     "lib": ["ES2022"],
     "module": "NodeNext",
-    "sourceMap": true,
-    "declaration": true,
-    "declarationMap": true,
     "verbatimModuleSyntax": true,
     "erasableSyntaxOnly": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
     "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noImplicitReturns": true,
-    "noImplicitOverride": true,
-    "noFallthroughCasesInSwitch": true
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "declarationMap": true
   },
-  "include": ["src/mod.ts"]
+  "include": [
+    "src/**/*"
+  ]
 }
