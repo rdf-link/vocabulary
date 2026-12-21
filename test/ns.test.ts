@@ -38,10 +38,10 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.XSD.terms).length, 39);
     })
 
-    it("has FOAF stable vocabulary", () => {
+    it("has FOAF vocabulary", () => {
         assert.equal(NS.FOAF.iri, "http://xmlns.com/foaf/0.1/");
         assert.equal(NS.FOAF.prefix, "foaf");
-        assert.equal(Object.keys(NS.FOAF.terms).length, 16);
+        assert.equal(Object.keys(NS.FOAF.terms).length, 17);
     })
 
     it("has EARL vocabulary", () => {
@@ -66,6 +66,48 @@ describe("NS", async () => {
         assert.equal(NS.VCARD.iri, "http://www.w3.org/2006/vcard/ns#");
         assert.equal(NS.VCARD.prefix, "vcard");
         assert.equal(Object.keys(NS.VCARD.terms).length, 128);
+    })
+
+    it("has DC vocabulary", () => {
+        assert.equal(NS.DC.iri, "http://purl.org/dc/terms/");
+        assert.equal(NS.DC.prefix, "dc");
+        assert.equal(Object.keys(NS.DC.terms).length, 98);
+    })
+
+    it("has DOAP vocabulary", () => {
+        assert.equal(NS.DOAP.iri, "http://usefulinc.com/ns/doap#");
+        assert.equal(NS.DOAP.prefix, "doap");
+        assert.equal(Object.keys(NS.DOAP.terms).length, 56);
+    })
+
+    it("has ONTOLOGY vocabulary", () => {
+        assert.equal(NS.ONTOLOGY.iri, "https://ns.rdf.link/ontology/");
+        assert.equal(NS.ONTOLOGY.prefix, "ontology");
+        assert.equal(Object.keys(NS.ONTOLOGY.terms).length, 19);
+    })
+
+    it("has MF vocabulary", () => {
+        assert.equal(NS.MF.iri, "http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#");
+        assert.equal(NS.MF.prefix, "mf");
+        assert.equal(Object.keys(NS.MF.terms).length, 37);
+    })
+
+    it("has SH vocabulary", () => {
+        assert.equal(NS.SH.iri, "http://www.w3.org/ns/shacl#");
+        assert.equal(NS.SH.prefix, "sh");
+        assert.equal(Object.keys(NS.SH.terms).length, 219);
+    })
+
+    it("has SHT vocabulary", () => {
+        assert.equal(NS.SHT.iri, "http://www.w3.org/ns/shacl-test#");
+        assert.equal(NS.SHT.prefix, "sht");
+        assert.equal(Object.keys(NS.SHT.terms).length, 33);
+    })
+
+    it("has SRLT vocabulary", () => {
+        assert.equal(NS.SRLT.iri, "http://www.w3.org/ns/sparql-rl-tests#");
+        assert.equal(NS.SRLT.prefix, "srlt");
+        assert.equal(Object.keys(NS.SRLT.terms).length, 10);
     })
 
     for (const [name, { iri, terms }] of Object.entries(NS)) {

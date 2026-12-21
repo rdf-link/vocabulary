@@ -20,19 +20,28 @@ import { RDF, RDFS, OWL, XSD } from "@rdf-link/vocabulary/core";
 console.log(RDF.type);
 ```
 
-The `other` module contains the FOAF vocabulary, limited to terms with status "stable".
+The `other` module contains:
+- DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
+- DOAP;
+- FOAF, limited to terms with status "stable" and `name`;
+- ONTOLOGY, the RDF Link ontology vocabulary.
 
 ```ts
-import { FOAF } from "@rdf-link/vocabulary/other";
+import { DC, DOAP, FOAF, ONTOLOGY } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);
 ```
 
-The `w3` module contains the EARL, SKOS, SKOSXL and VCARD vocabularies. VCARD leaves out deprecated terms.
+The `w3` module contains:
+- EARL, SKOS and SKOSXL;
+- MF, the W3C test manifest vocabulary;
+- SH, the SHACL vocabulary, including SHACL 1.2 terms still under development;
+- SHT and SRLT, the SHACL and SPARQL-RL test suite vocabularies, which have no published definition and follow the terms used by the test suites;
+- VCARD, without deprecated terms.
 
 ```ts
-import { EARL, SKOS, SKOSXL, VCARD } from "@rdf-link/vocabulary/w3";
+import { EARL, MF, SH, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

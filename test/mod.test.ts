@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, EARL, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, EARL, DC, DOAP, ONTOLOGY, MF, SH, SHT, SRLT, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 9);
+        assert.equal(Object.keys(NS).length, 16);
     })
 
     it("exports core vocabularies", () => {
@@ -16,7 +16,10 @@ describe("@rdf-link/vocabulary", async () => {
     })
 
     it("export other vocabularies", () => {
-        assert.equal(Object.keys(FOAF).length, 16);
+        assert.equal(Object.keys(FOAF).length, 17);
+        assert.equal(Object.keys(DC).length, 98);
+        assert.equal(Object.keys(DOAP).length, 56);
+        assert.equal(Object.keys(ONTOLOGY).length, 19);
     })
 
     it("export w3 vocabularies", () => {
@@ -24,6 +27,10 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(SKOS).length, 32);
         assert.equal(Object.keys(SKOSXL).length, 6);
         assert.equal(Object.keys(VCARD).length, 128);
+        assert.equal(Object.keys(MF).length, 37);
+        assert.equal(Object.keys(SH).length, 219);
+        assert.equal(Object.keys(SHT).length, 33);
+        assert.equal(Object.keys(SRLT).length, 10);
     })
 
     it("exports datatype and default datatype utils", () => {
