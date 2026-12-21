@@ -1,5 +1,5 @@
 // See also: http://xmlns.com/foaf/spec/
-// Limited to terms with status "stable"
+// Limited to terms with status "stable", plus the widely used name (status "testing")
 export const FOAF = {
     Agent: "http://xmlns.com/foaf/0.1/Agent",
     Person: "http://xmlns.com/foaf/0.1/Person",
@@ -14,6 +14,7 @@ export const FOAF = {
     maker: "http://xmlns.com/foaf/0.1/maker",
     mbox: "http://xmlns.com/foaf/0.1/mbox",
     member: "http://xmlns.com/foaf/0.1/member",
+    name: "http://xmlns.com/foaf/0.1/name",
     page: "http://xmlns.com/foaf/0.1/page",
     primaryTopic: "http://xmlns.com/foaf/0.1/primaryTopic",
     weblog: "http://xmlns.com/foaf/0.1/weblog",
