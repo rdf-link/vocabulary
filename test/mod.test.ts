@@ -23,7 +23,7 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(EARL).length, 34);
         assert.equal(Object.keys(SKOS).length, 32);
         assert.equal(Object.keys(SKOSXL).length, 6);
-        assert.equal(Object.keys(VCARD).length, 93);
+        assert.equal(Object.keys(VCARD).length, 128);
     })
 
     it("exports datatype and default datatype utils", () => {

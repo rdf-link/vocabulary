@@ -16,7 +16,7 @@ describe("W3 vocabularies", async () => {
         assert.equal(Object.keys(SKOSXL).length, 6);
     })
 
-    it("VCARD has 93 terms", () => {
-        assert.equal(Object.keys(VCARD).length, 93);
+    it("VCARD has 128 terms", () => {
+        assert.equal(Object.keys(VCARD).length, 128);
     })
 })

@@ -11,7 +11,7 @@ The `@rdf-link/vocabulary` JavaScript library:
 
 ## Vocabularies
 
-The `core` module contains the RDF, RDFS, OWL and XSD vocabularies.
+The `core` module contains the RDF, RDFS, OWL and XSD vocabularies. XSD is limited to the [datatypes recommended for use in RDF](https://www.w3.org/TR/rdf11-concepts/#xsd-datatypes), so it leaves out types such as `QName`, `ID` and `ENTITY`.
 
 ```ts
 import { RDF, RDFS, OWL, XSD } from "@rdf-link/vocabulary/core";
@@ -20,7 +20,7 @@ import { RDF, RDFS, OWL, XSD } from "@rdf-link/vocabulary/core";
 console.log(RDF.type);
 ```
 
-The `other` module contains the FOAF (stable) vocabulary.
+The `other` module contains the FOAF vocabulary, limited to terms with status "stable".
 
 ```ts
 import { FOAF } from "@rdf-link/vocabulary/other";
@@ -29,7 +29,7 @@ import { FOAF } from "@rdf-link/vocabulary/other";
 console.log(FOAF.knows);
 ```
 
-The `w3` module contains the EARL, SKOS, SKOSXL and VCARD vocabularies.
+The `w3` module contains the EARL, SKOS, SKOSXL and VCARD vocabularies. VCARD leaves out deprecated terms.
 
 ```ts
 import { EARL, SKOS, SKOSXL, VCARD } from "@rdf-link/vocabulary/w3";
@@ -71,18 +71,18 @@ console.log(DEFAULT_DATATYPE)
 
 ## Type definitions
 
-A vocabulary is a Record where keys are strings and corresponding values are the key prefixed by the vocabulary's base IRI.
+A vocabulary is a Record where keys are strings and corresponding values are the key prefixed by the vocabulary's base IRI. Pass the terms as the second type parameter to check each value against its key; without it, only the base IRI is checked.
 
 ```ts
-export type IVocabulary<BaseIri extends string> = {
-    [K in string]: `${BaseIri}${K}`
+export type IVocabulary<BaseIri extends string, Term extends string = string> = {
+    [K in Term]: `${BaseIri}${K}`
 }
 ```
 
 A namespace has a base IRI, an associated prefix (by convention for [abbreviated IRI form](https://www.w3.org/TR/rdf11-concepts/#vocabularies)) and terms.
 
 ```ts
-export interface INamespace<BaseIri extends string, Vocabulary extends IVocabulary<BaseIri>> {
+export interface INamespace<BaseIri extends string, Vocabulary extends IVocabulary<BaseIri, Extract<keyof Vocabulary, string>>> {
     iri: BaseIri;
     prefix: string;
     terms: Vocabulary;
