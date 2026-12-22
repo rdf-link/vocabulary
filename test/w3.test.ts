@@ -1,9 +1,13 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, OA, ODRL, ORG, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SOSA, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ACL, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, OA, ODRL, ORG, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SOSA, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
+    it("ACL has 19 terms", () => {
+        assert.equal(Object.keys(ACL).length, 19);
+    })
+
     it("ADMS has 17 terms", () => {
         assert.equal(Object.keys(ADMS).length, 17);
     })

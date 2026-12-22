@@ -44,6 +44,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.FOAF.terms).length, 17);
     })
 
+    it("has ACL vocabulary", () => {
+        assert.equal(NS.ACL.iri, "http://www.w3.org/ns/auth/acl#");
+        assert.equal(NS.ACL.prefix, "acl");
+        assert.equal(Object.keys(NS.ACL.terms).length, 19);
+    })
+
     it("has ADMS vocabulary", () => {
         assert.equal(NS.ADMS.iri, "http://www.w3.org/ns/adms#");
         assert.equal(NS.ADMS.prefix, "adms");
