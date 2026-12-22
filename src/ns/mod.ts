@@ -11,6 +11,7 @@ export * from "./doap.js";
 export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./foaf.js";
+export * from "./formats.js";
 export * from "./geo.js";
 export * from "./geop.js";
 export * from "./ldp.js";

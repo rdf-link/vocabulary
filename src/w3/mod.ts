@@ -6,6 +6,7 @@ export * from "./csvw.js";
 export * from "./dcat.js";
 export * from "./dqv.js";
 export * from "./earl.js";
+export * from "./formats.js";
 export * from "./geop.js";
 export * from "./ldp.js";
 export * from "./locn.js";

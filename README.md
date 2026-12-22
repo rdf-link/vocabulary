@@ -49,6 +49,7 @@ The `w3` module contains:
 - DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
 - DQV, the [Data Quality Vocabulary](https://www.w3.org/TR/vocab-dqv/);
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
+- FORMATS, the W3C [file formats](https://www.w3.org/ns/formats/), such as Turtle and JSON-LD;
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
 - LDP, the [Linked Data Platform](https://www.w3.org/TR/ldp/) vocabulary, including [paging](https://www.w3.org/TR/ldp-paging/) and [Linked Data Notifications](https://www.w3.org/TR/ldn/) terms, without archaic terms;
 - LOCN, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.1.1/);
@@ -71,7 +72,7 @@ The `w3` module contains:
 - VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
 
 ```ts
-import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

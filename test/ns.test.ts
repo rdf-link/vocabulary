@@ -182,6 +182,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.ONTOLOGY.terms).length, 19);
     })
 
+    it("has FORMATS vocabulary", () => {
+        assert.equal(NS.FORMATS.iri, "http://www.w3.org/ns/formats/");
+        assert.equal(NS.FORMATS.prefix, "formats");
+        assert.equal(Object.keys(NS.FORMATS.terms).length, 26);
+    })
+
     it("has GEO vocabulary", () => {
         assert.equal(NS.GEO.iri, "http://www.opengis.net/ont/geosparql#");
         assert.equal(NS.GEO.prefix, "geo");
