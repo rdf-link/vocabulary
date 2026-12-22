@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { BIBO, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
 
 describe("Other vocabularies", async () => {
     it("FOAF has 17 terms", () => {
@@ -10,6 +10,10 @@ describe("Other vocabularies", async () => {
 
     it("BIBO has 137 terms", () => {
         assert.equal(Object.keys(BIBO).length, 137);
+    })
+
+    it("CC has 29 terms", () => {
+        assert.equal(Object.keys(CC).length, 29);
     })
 
     it("DC has 98 terms", () => {

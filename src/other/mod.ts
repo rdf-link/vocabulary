@@ -1,4 +1,5 @@
 export * from "./bibo.js";
+export * from "./cc.js";
 export * from "./dc.js";
 export * from "./doap.js";
 export * from "./foaf.js";

@@ -22,6 +22,7 @@ console.log(RDF.type);
 
 The `other` module contains:
 - BIBO, the [Bibliographic Ontology](https://www.dublincore.org/specifications/bibo/bibo/), without deprecated terms;
+- CC, the [Creative Commons Rights Expression Language](https://creativecommons.org/ns);
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
 - DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
@@ -33,7 +34,7 @@ The `other` module contains:
 - SPDX, the [Software Package Data Exchange](https://spdx.org/rdf/terms/) 2.3 vocabulary, without deprecated terms.
 
 ```ts
-import { BIBO, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

@@ -158,6 +158,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.BIBO.terms).length, 137);
     })
 
+    it("has CC vocabulary", () => {
+        assert.equal(NS.CC.iri, "http://creativecommons.org/ns#");
+        assert.equal(NS.CC.prefix, "cc");
+        assert.equal(Object.keys(NS.CC.terms).length, 29);
+    })
+
     it("has DC vocabulary", () => {
         assert.equal(NS.DC.iri, "http://purl.org/dc/terms/");
         assert.equal(NS.DC.prefix, "dc");
