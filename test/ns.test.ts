@@ -254,6 +254,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.ORG.terms).length, 45);
     })
 
+    it("has PROF vocabulary", () => {
+        assert.equal(NS.PROF.iri, "http://www.w3.org/ns/dx/prof/");
+        assert.equal(NS.PROF.prefix, "prof");
+        assert.equal(Object.keys(NS.PROF.terms).length, 10);
+    })
+
     it("has PROV vocabulary", () => {
         assert.equal(NS.PROV.iri, "http://www.w3.org/ns/prov#");
         assert.equal(NS.PROV.prefix, "prov");

@@ -61,6 +61,7 @@ The `w3` module contains:
 - OA, the [Web Annotation](https://www.w3.org/TR/annotation-vocab/) vocabulary;
 - ODRL, the [Open Digital Rights Language](https://www.w3.org/TR/odrl-vocab/) (version 2.2), without deprecated terms;
 - ORG, the [Organization Ontology](https://www.w3.org/TR/vocab-org/);
+- PROF, the [Profiles Vocabulary](https://www.w3.org/TR/dx-prof/);
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
 - QB, the [RDF Data Cube](https://www.w3.org/TR/vocab-data-cube/) vocabulary;
 - RR, the [R2RML](https://www.w3.org/TR/r2rml/) vocabulary for mapping relational databases to RDF;
@@ -78,7 +79,7 @@ The `w3` module contains:
 - VS, the [vocabulary for the status of vocabulary terms](https://www.w3.org/2003/06/sw-vocab-status/note), such as stable or testing.
 
 ```ts
-import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

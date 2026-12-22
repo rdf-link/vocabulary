@@ -16,6 +16,7 @@ export * from "./mf.js";
 export * from "./oa.js";
 export * from "./odrl.js";
 export * from "./org.js";
+export * from "./prof.js";
 export * from "./prov.js";
 export * from "./qb.js";
 export * from "./rr.js";
