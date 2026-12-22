@@ -128,6 +128,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SSN_SYSTEM.terms).length, 31);
     })
 
+    it("has SPACE vocabulary", () => {
+        assert.equal(NS.SPACE.iri, "http://www.w3.org/ns/pim/space#");
+        assert.equal(NS.SPACE.prefix, "space");
+        assert.equal(Object.keys(NS.SPACE.terms).length, 16);
+    })
+
     it("has TIME vocabulary", () => {
         assert.equal(NS.TIME.iri, "http://www.w3.org/2006/time#");
         assert.equal(NS.TIME.prefix, "time");
