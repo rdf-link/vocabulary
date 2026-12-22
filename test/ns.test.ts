@@ -302,6 +302,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SDMX_SUBJECT.terms).length, 42);
     })
 
+    it("has SF vocabulary", () => {
+        assert.equal(NS.SF.iri, "http://www.opengis.net/ont/sf#");
+        assert.equal(NS.SF.prefix, "sf");
+        assert.equal(Object.keys(NS.SF.terms).length, 20);
+    })
+
     it("has SPDX vocabulary", () => {
         assert.equal(NS.SPDX.iri, "http://spdx.org/rdf/terms#");
         assert.equal(NS.SPDX.prefix, "spdx");

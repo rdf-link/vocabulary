@@ -26,15 +26,16 @@ The `other` module contains:
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
 - DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
-- GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function, rule and Simple Features geometry type vocabularies, which have their own namespaces;
+- GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function and rule vocabularies, which have their own namespaces. Its Simple Features geometry types are in `SF`;
 - ONTOLOGY, the RDF Link ontology vocabulary;
 - RML, the [RDF Mapping Language](https://kg-construct.github.io/rml-core/spec/docs/) (`http://w3id.org/rml/`), still under development, not the earlier `http://semweb.mmlab.be/ns/rml#`;
 - SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`;
 - SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT;
+- SF, the OGC [Simple Features](https://docs.ogc.org/is/22-047r1/22-047r1.html) geometry types, for use with GeoSPARQL (`GEO`);
 - SPDX, the [Software Package Data Exchange](https://spdx.org/rdf/terms/) 2.3 vocabulary, without deprecated terms.
 
 ```ts
-import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);
