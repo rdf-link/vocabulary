@@ -22,6 +22,7 @@ export * from "./qb.js";
 export * from "./rdf.js";
 export * from "./rdfs.js";
 export * from "./schema.js";
+export * from "./sd.js";
 export * from "./sdmx.js";
 export * from "./sdmx_attribute.js";
 export * from "./sdmx_code.js";

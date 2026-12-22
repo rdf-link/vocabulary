@@ -52,6 +52,7 @@ The `w3` module contains:
 - ORG, the [Organization Ontology](https://www.w3.org/TR/vocab-org/);
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
 - QB, the [RDF Data Cube](https://www.w3.org/TR/vocab-data-cube/) vocabulary;
+- SD, the [SPARQL Service Description](https://www.w3.org/TR/sparql11-service-description/) vocabulary, including [SPARQL 1.2](https://www.w3.org/TR/sparql12-service-description/) terms still under development;
 - SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
 - SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
 - SKOS, the [Simple Knowledge Organization System](https://www.w3.org/TR/skos-reference/), and SKOSXL, its [extension for labels](https://www.w3.org/TR/skos-reference/#xl);
@@ -61,7 +62,7 @@ The `w3` module contains:
 - VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
 
 ```ts
-import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, OA, ODRL, ORG, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SOSA, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, OA, ODRL, ORG, PROV, QB, SD, SHACL, SHT, SKOS, SKOSXL, SOSA, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);
