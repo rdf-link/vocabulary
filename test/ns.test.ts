@@ -314,6 +314,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SPDX.terms).length, 215);
     })
 
+    it("has VANN vocabulary", () => {
+        assert.equal(NS.VANN.iri, "http://purl.org/vocab/vann/");
+        assert.equal(NS.VANN.prefix, "vann");
+        assert.equal(Object.keys(NS.VANN.terms).length, 6);
+    })
+
     it("has RML vocabulary", () => {
         assert.equal(NS.RML.iri, "http://w3id.org/rml/");
         assert.equal(NS.RML.prefix, "rml");

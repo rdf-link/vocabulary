@@ -51,6 +51,7 @@ export * from "./srlt.js";
 export * from "./ssn.js";
 export * from "./ssn_system.js";
 export * from "./time.js";
+export * from "./vann.js";
 export * from "./vcard.js";
 export * from "./void.js";
 export * from "./xsd.js";

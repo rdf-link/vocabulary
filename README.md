@@ -32,10 +32,11 @@ The `other` module contains:
 - SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`;
 - SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT;
 - SF, the OGC [Simple Features](https://docs.ogc.org/is/22-047r1/22-047r1.html) geometry types, for use with GeoSPARQL (`GEO`);
-- SPDX, the [Software Package Data Exchange](https://spdx.org/rdf/terms/) 2.3 vocabulary, without deprecated terms.
+- SPDX, the [Software Package Data Exchange](https://spdx.org/rdf/terms/) 2.3 vocabulary, without deprecated terms;
+- VANN, the [vocabulary for annotating vocabulary descriptions](https://vocab.org/vann/), such as their preferred prefix.
 
 ```ts
-import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);
