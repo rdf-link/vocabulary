@@ -40,6 +40,7 @@ The `w3` module contains:
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
+- ODRL, the [Open Digital Rights Language](https://www.w3.org/TR/odrl-vocab/) (version 2.2), without deprecated terms;
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
 - SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
 - SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
@@ -48,7 +49,7 @@ The `w3` module contains:
 - VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms.
 
 ```ts
-import { DCAT, EARL, GEOP, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);
