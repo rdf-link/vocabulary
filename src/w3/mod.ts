@@ -1,4 +1,5 @@
 export * from "./acl.js";
+export * from "./acp.js";
 export * from "./adms.js";
 export * from "./as.js";
 export * from "./csvw.js";

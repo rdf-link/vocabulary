@@ -50,6 +50,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.ACL.terms).length, 19);
     })
 
+    it("has ACP vocabulary", () => {
+        assert.equal(NS.ACP.iri, "http://www.w3.org/ns/solid/acp#");
+        assert.equal(NS.ACP.prefix, "acp");
+        assert.equal(Object.keys(NS.ACP.terms).length, 35);
+    })
+
     it("has ADMS vocabulary", () => {
         assert.equal(NS.ADMS.iri, "http://www.w3.org/ns/adms#");
         assert.equal(NS.ADMS.prefix, "adms");
