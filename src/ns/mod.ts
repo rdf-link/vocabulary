@@ -43,6 +43,7 @@ export * from "./skosxl.js";
 export * from "./solid.js";
 export * from "./sosa.js";
 export * from "./space.js";
+export * from "./spdx.js";
 export * from "./srlt.js";
 export * from "./ssn.js";
 export * from "./ssn_system.js";

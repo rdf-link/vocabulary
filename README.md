@@ -29,10 +29,11 @@ The `other` module contains:
 - ONTOLOGY, the RDF Link ontology vocabulary;
 - RML, the [RDF Mapping Language](https://kg-construct.github.io/rml-core/spec/docs/) (`http://w3id.org/rml/`), still under development, not the earlier `http://semweb.mmlab.be/ns/rml#`;
 - SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`;
-- SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT.
+- SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT;
+- SPDX, the [Software Package Data Exchange](https://spdx.org/rdf/terms/) 2.3 vocabulary, without deprecated terms.
 
 ```ts
-import { BIBO, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT } from "@rdf-link/vocabulary/other";
+import { BIBO, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SPDX } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

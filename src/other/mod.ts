@@ -14,3 +14,4 @@ export * from "./sdmx_dimension.js";
 export * from "./sdmx_measure.js";
 export * from "./sdmx_metadata.js";
 export * from "./sdmx_subject.js";
+export * from "./spdx.js";
