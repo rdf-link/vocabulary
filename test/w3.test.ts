@@ -1,9 +1,13 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
+    it("DCAT has 52 terms", () => {
+        assert.equal(Object.keys(DCAT).length, 52);
+    })
+
     it("EARL has 34 terms", () => {
         assert.equal(Object.keys(EARL).length, 34);
     })

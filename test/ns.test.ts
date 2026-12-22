@@ -44,6 +44,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.FOAF.terms).length, 17);
     })
 
+    it("has DCAT vocabulary", () => {
+        assert.equal(NS.DCAT.iri, "http://www.w3.org/ns/dcat#");
+        assert.equal(NS.DCAT.prefix, "dcat");
+        assert.equal(Object.keys(NS.DCAT.terms).length, 52);
+    })
+
     it("has EARL vocabulary", () => {
         assert.equal(NS.EARL.iri, "http://www.w3.org/ns/earl#");
         assert.equal(NS.EARL.prefix, "earl");

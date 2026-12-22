@@ -34,6 +34,7 @@ console.log(FOAF.knows);
 ```
 
 The `w3` module contains:
+- DCAT, the Data Catalog Vocabulary (version 3);
 - EARL, SKOS and SKOSXL;
 - MF, the W3C test manifest vocabulary;
 - SHACL, including SHACL 1.2 terms still under development;
@@ -41,7 +42,7 @@ The `w3` module contains:
 - VCARD, without deprecated terms.
 
 ```ts
-import { EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

@@ -1,3 +1,4 @@
+export * from "./dcat.js";
 export * from "./earl.js";
 export * from "./mf.js";
 export * from "./shacl.js";
