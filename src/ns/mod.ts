@@ -11,6 +11,7 @@ export * from "./owl.js";
 export * from "./prov.js";
 export * from "./rdf.js";
 export * from "./rdfs.js";
+export * from "./schema.js";
 export * from "./shacl.js";
 export * from "./sht.js";
 export * from "./skos.js";

@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { DC, DOAP, FOAF, GEO, ONTOLOGY } from "@rdf-link/vocabulary/other";
+import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA } from "@rdf-link/vocabulary/other";
 
 describe("Other vocabularies", async () => {
     it("FOAF has 17 terms", () => {
@@ -22,5 +22,9 @@ describe("Other vocabularies", async () => {
 
     it("ONTOLOGY has 19 terms", () => {
         assert.equal(Object.keys(ONTOLOGY).length, 19);
+    })
+
+    it("SCHEMA has 2928 terms", () => {
+        assert.equal(Object.keys(SCHEMA).length, 2928);
     })
 })

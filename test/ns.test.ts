@@ -122,6 +122,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.PROV.terms).length, 80);
     })
 
+    it("has SCHEMA vocabulary", () => {
+        assert.equal(NS.SCHEMA.iri, "https://schema.org/");
+        assert.equal(NS.SCHEMA.prefix, "schema");
+        assert.equal(Object.keys(NS.SCHEMA.terms).length, 2928);
+    })
+
     it("has SHACL vocabulary", () => {
         assert.equal(NS.SHACL.iri, "http://www.w3.org/ns/shacl#");
         assert.equal(NS.SHACL.prefix, "shacl");
