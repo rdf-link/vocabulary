@@ -45,6 +45,7 @@ The `w3` module contains:
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
+- OA, the [Web Annotation](https://www.w3.org/TR/annotation-vocab/) vocabulary;
 - ODRL, the [Open Digital Rights Language](https://www.w3.org/TR/odrl-vocab/) (version 2.2), without deprecated terms;
 - ORG, the [Organization Ontology](https://www.w3.org/TR/vocab-org/);
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
@@ -57,7 +58,7 @@ The `w3` module contains:
 - VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
 
 ```ts
-import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, ODRL, ORG, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, OA, ODRL, ORG, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

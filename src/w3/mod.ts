@@ -6,6 +6,7 @@ export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./geop.js";
 export * from "./mf.js";
+export * from "./oa.js";
 export * from "./odrl.js";
 export * from "./org.js";
 export * from "./prov.js";

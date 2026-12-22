@@ -146,6 +146,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.MF.terms).length, 37);
     })
 
+    it("has OA vocabulary", () => {
+        assert.equal(NS.OA.iri, "http://www.w3.org/ns/oa#");
+        assert.equal(NS.OA.prefix, "oa");
+        assert.equal(Object.keys(NS.OA.terms).length, 68);
+    })
+
     it("has ODRL vocabulary", () => {
         assert.equal(NS.ODRL.iri, "http://www.w3.org/ns/odrl/2/");
         assert.equal(NS.ODRL.prefix, "odrl");
