@@ -11,7 +11,7 @@ The `@rdf-link/vocabulary` JavaScript library:
 
 ## Vocabularies
 
-The `core` module contains the RDF, RDFS, OWL and XSD vocabularies. XSD is limited to the [datatypes recommended for use in RDF](https://www.w3.org/TR/rdf11-concepts/#xsd-datatypes), so it leaves out types such as `QName`, `ID` and `ENTITY`.
+The `core` module contains the [RDF](https://www.w3.org/TR/rdf11-concepts/), [RDFS](https://www.w3.org/TR/rdf-schema/), [OWL](https://www.w3.org/TR/owl2-overview/) and [XSD](https://www.w3.org/TR/xmlschema11-2/) vocabularies. XSD is limited to the [datatypes recommended for use in RDF](https://www.w3.org/TR/rdf11-concepts/#xsd-datatypes), so it leaves out types such as `QName`, `ID` and `ENTITY`.
 
 ```ts
 import { RDF, RDFS, OWL, XSD } from "@rdf-link/vocabulary/core";
@@ -22,8 +22,8 @@ console.log(RDF.type);
 
 The `other` module contains:
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
-- DOAP;
-- FOAF, limited to terms with status "stable" and `name`;
+- DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
+- FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
 - ONTOLOGY, the RDF Link ontology vocabulary.
 
 ```ts
@@ -34,15 +34,16 @@ console.log(FOAF.knows);
 ```
 
 The `w3` module contains:
-- DCAT, the Data Catalog Vocabulary (version 3);
-- EARL, SKOS and SKOSXL;
+- DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
+- EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, a prefix it shares with OGC GeoSPARQL;
-- MF, the W3C test manifest vocabulary;
+- MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
-- SHACL, including SHACL 1.2 terms still under development;
-- SHT and SRLT, the SHACL and SPARQL-RL test suite vocabularies, which have no published definition and follow the terms used by the test suites;
+- SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
+- SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
+- SKOS, the [Simple Knowledge Organization System](https://www.w3.org/TR/skos-reference/), and SKOSXL, its [extension for labels](https://www.w3.org/TR/skos-reference/#xl);
 - TIME, the [OWL-Time](https://www.w3.org/TR/owl-time/) ontology, without deprecated terms;
-- VCARD, without deprecated terms.
+- VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms.
 
 ```ts
 import { DCAT, EARL, GEOP, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
