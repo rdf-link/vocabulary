@@ -10,6 +10,7 @@ export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./formats.js";
 export * from "./geop.js";
+export * from "./hydra.js";
 export * from "./ldp.js";
 export * from "./locn.js";
 export * from "./mf.js";

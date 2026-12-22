@@ -55,6 +55,7 @@ The `w3` module contains:
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
 - FORMATS, the W3C [file formats](https://www.w3.org/ns/formats/), such as Turtle and JSON-LD;
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
+- HYDRA, the [Hydra Core Vocabulary](https://www.hydra-cg.com/spec/latest/core/) for describing web APIs, still under development, without archaic terms;
 - LDP, the [Linked Data Platform](https://www.w3.org/TR/ldp/) vocabulary, including [paging](https://www.w3.org/TR/ldp-paging/) and [Linked Data Notifications](https://www.w3.org/TR/ldn/) terms, without archaic terms;
 - LOCN, the [Core Location Vocabulary](https://semiceu.github.io/Core-Location-Vocabulary/releases/2.1.1/);
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
@@ -79,7 +80,7 @@ The `w3` module contains:
 - VS, the [vocabulary for the status of vocabulary terms](https://www.w3.org/2003/06/sw-vocab-status/note), such as stable or testing.
 
 ```ts
-import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

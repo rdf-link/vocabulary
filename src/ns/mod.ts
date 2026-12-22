@@ -16,6 +16,7 @@ export * from "./foaf.js";
 export * from "./formats.js";
 export * from "./geo.js";
 export * from "./geop.js";
+export * from "./hydra.js";
 export * from "./ldp.js";
 export * from "./locn.js";
 export * from "./mf.js";

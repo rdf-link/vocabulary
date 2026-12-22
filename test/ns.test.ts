@@ -218,6 +218,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.GEOP.terms).length, 7);
     })
 
+    it("has HYDRA vocabulary", () => {
+        assert.equal(NS.HYDRA.iri, "http://www.w3.org/ns/hydra/core#");
+        assert.equal(NS.HYDRA.prefix, "hydra");
+        assert.equal(Object.keys(NS.HYDRA.terms).length, 66);
+    })
+
     it("has LDP vocabulary", () => {
         assert.equal(NS.LDP.iri, "http://www.w3.org/ns/ldp#");
         assert.equal(NS.LDP.prefix, "ldp");
