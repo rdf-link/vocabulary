@@ -92,6 +92,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.VCARD.terms).length, 128);
     })
 
+    it("has VOID vocabulary", () => {
+        assert.equal(NS.VOID.iri, "http://rdfs.org/ns/void#");
+        assert.equal(NS.VOID.prefix, "void");
+        assert.equal(Object.keys(NS.VOID.terms).length, 31);
+    })
+
     it("has DC vocabulary", () => {
         assert.equal(NS.DC.iri, "http://purl.org/dc/terms/");
         assert.equal(NS.DC.prefix, "dc");

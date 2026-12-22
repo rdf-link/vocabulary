@@ -48,10 +48,11 @@ The `w3` module contains:
 - SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
 - SKOS, the [Simple Knowledge Organization System](https://www.w3.org/TR/skos-reference/), and SKOSXL, its [extension for labels](https://www.w3.org/TR/skos-reference/#xl);
 - TIME, the [OWL-Time](https://www.w3.org/TR/owl-time/) ontology, without deprecated terms;
-- VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms.
+- VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms;
+- VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
 
 ```ts
-import { AS, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
+import { AS, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

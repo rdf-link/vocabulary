@@ -22,4 +22,5 @@ export * from "./skosxl.js";
 export * from "./srlt.js";
 export * from "./time.js";
 export * from "./vcard.js";
+export * from "./void.js";
 export * from "./xsd.js";
