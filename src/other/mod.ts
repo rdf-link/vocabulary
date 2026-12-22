@@ -4,6 +4,7 @@ export * from "./doap.js";
 export * from "./foaf.js";
 export * from "./geo.js";
 export * from "./ontology.js";
+export * from "./rml.js";
 export * from "./schema.js";
 export * from "./sdmx.js";
 export * from "./sdmx_attribute.js";

@@ -290,6 +290,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SDMX_SUBJECT.terms).length, 42);
     })
 
+    it("has RML vocabulary", () => {
+        assert.equal(NS.RML.iri, "http://w3id.org/rml/");
+        assert.equal(NS.RML.prefix, "rml");
+        assert.equal(Object.keys(NS.RML.terms).length, 136);
+    })
+
     it("has RR vocabulary", () => {
         assert.equal(NS.RR.iri, "http://www.w3.org/ns/r2rml#");
         assert.equal(NS.RR.prefix, "rr");
