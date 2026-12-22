@@ -68,6 +68,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.AS.terms).length, 137);
     })
 
+    it("has BSL vocabulary", () => {
+        assert.equal(NS.BSL.iri, "https://www.w3.org/ns/credentials/status#");
+        assert.equal(NS.BSL.prefix, "bsl");
+        assert.equal(Object.keys(NS.BSL.terms).length, 14);
+    })
+
     it("has CRED vocabulary", () => {
         assert.equal(NS.CRED.iri, "https://www.w3.org/2018/credentials#");
         assert.equal(NS.CRED.prefix, "cred");

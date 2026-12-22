@@ -47,6 +47,7 @@ The `w3` module contains:
 - ACP, the Solid [Access Control Policy](https://solidproject.org/TR/acp) language;
 - ADMS, the [Asset Description Metadata Schema](https://semiceu.github.io/ADMS/releases/2.00/) (version 2.00), without deprecated terms;
 - AS, the [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-vocabulary/) vocabulary, including [ActivityPub](https://www.w3.org/TR/activitypub/) terms (excludes deprecated terms);
+- BSL, the [Bitstring Status List](https://www.w3.org/TR/vc-bitstring-status-list/) vocabulary for the status of verifiable credentials (`CRED`);
 - CRED, the [Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/) vocabulary, including a [version 2.1](https://www.w3.org/TR/vc-data-model-2.1/) term still under development, without deprecated terms;
 - CSVW, the [CSV on the Web](https://www.w3.org/ns/csvw) vocabulary;
 - DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
@@ -80,7 +81,7 @@ The `w3` module contains:
 - VS, the [vocabulary for the status of vocabulary terms](https://www.w3.org/2003/06/sw-vocab-status/note), such as stable or testing.
 
 ```ts
-import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

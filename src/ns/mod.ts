@@ -3,6 +3,7 @@ export * from "./acp.js";
 export * from "./adms.js";
 export * from "./as.js";
 export * from "./bibo.js";
+export * from "./bsl.js";
 export * from "./cc.js";
 export * from "./cred.js";
 export * from "./csvw.js";
