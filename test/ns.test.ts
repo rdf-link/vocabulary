@@ -200,6 +200,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.DOAP.terms).length, 56);
     })
 
+    it("has DPROD vocabulary", () => {
+        assert.equal(NS.DPROD.iri, "https://www.omg.org/spec/DPROD/dprod/");
+        assert.equal(NS.DPROD.prefix, "dprod");
+        assert.equal(Object.keys(NS.DPROD.terms).length, 19);
+    })
+
     it("has ONTOLOGY vocabulary", () => {
         assert.equal(NS.ONTOLOGY.iri, "https://ns.rdf.link/ontology/");
         assert.equal(NS.ONTOLOGY.prefix, "ontology");

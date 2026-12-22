@@ -25,6 +25,7 @@ The `other` module contains:
 - CC, the [Creative Commons Rights Expression Language](https://creativecommons.org/ns);
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
 - DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
+- DPROD, the [Data Product Ontology](https://ekgf.org/dprod/) (version 1.0), which extends `DCAT` to describe data products;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
 - GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function and rule vocabularies, which have their own namespaces. Its Simple Features geometry types are in `SF`;
 - ONTOLOGY, the RDF Link ontology vocabulary;
@@ -36,7 +37,7 @@ The `other` module contains:
 - VANN, the [vocabulary for annotating vocabulary descriptions](https://vocab.org/vann/), such as their preferred prefix.
 
 ```ts
-import { BIBO, CC, DC, DOAP, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, DPROD, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

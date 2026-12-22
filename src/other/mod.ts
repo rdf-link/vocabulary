@@ -2,6 +2,7 @@ export * from "./bibo.js";
 export * from "./cc.js";
 export * from "./dc.js";
 export * from "./doap.js";
+export * from "./dprod.js";
 export * from "./foaf.js";
 export * from "./geo.js";
 export * from "./ontology.js";
