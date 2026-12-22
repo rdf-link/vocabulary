@@ -194,6 +194,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.LDP.terms).length, 28);
     })
 
+    it("has LOCN vocabulary", () => {
+        assert.equal(NS.LOCN.iri, "http://www.w3.org/ns/locn#");
+        assert.equal(NS.LOCN.prefix, "locn");
+        assert.equal(Object.keys(NS.LOCN.terms).length, 17);
+    })
+
     it("has MF vocabulary", () => {
         assert.equal(NS.MF.iri, "http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#");
         assert.equal(NS.MF.prefix, "mf");

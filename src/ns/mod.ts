@@ -13,6 +13,7 @@ export * from "./foaf.js";
 export * from "./geo.js";
 export * from "./geop.js";
 export * from "./ldp.js";
+export * from "./locn.js";
 export * from "./mf.js";
 export * from "./oa.js";
 export * from "./odrl.js";
