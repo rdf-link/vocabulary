@@ -24,6 +24,7 @@ export * from "./prov.js";
 export * from "./qb.js";
 export * from "./rdf.js";
 export * from "./rdfs.js";
+export * from "./rr.js";
 export * from "./schema.js";
 export * from "./sd.js";
 export * from "./sdmx.js";

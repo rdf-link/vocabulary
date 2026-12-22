@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
     it("ACL has 19 terms", () => {
@@ -110,6 +110,10 @@ describe("W3 vocabularies", async () => {
 
     it("QB has 36 terms", () => {
         assert.equal(Object.keys(QB).length, 36);
+    })
+
+    it("RR has 42 terms", () => {
+        assert.equal(Object.keys(RR).length, 42);
     })
 
     it("SD has 41 terms", () => {
