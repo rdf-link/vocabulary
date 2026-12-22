@@ -350,6 +350,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SD.terms).length, 41);
     })
 
+    it("has SEC vocabulary", () => {
+        assert.equal(NS.SEC.iri, "https://w3id.org/security#");
+        assert.equal(NS.SEC.prefix, "sec");
+        assert.equal(Object.keys(NS.SEC.terms).length, 54);
+    })
+
     it("has SHACL vocabulary", () => {
         assert.equal(NS.SHACL.iri, "http://www.w3.org/ns/shacl#");
         assert.equal(NS.SHACL.prefix, "shacl");

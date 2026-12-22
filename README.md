@@ -64,6 +64,7 @@ The `w3` module contains:
 - QB, the [RDF Data Cube](https://www.w3.org/TR/vocab-data-cube/) vocabulary;
 - RR, the [R2RML](https://www.w3.org/TR/r2rml/) vocabulary for mapping relational databases to RDF;
 - SD, the [SPARQL Service Description](https://www.w3.org/TR/sparql11-service-description/) vocabulary, including [SPARQL 1.2](https://www.w3.org/TR/sparql12-service-description/) terms still under development;
+- SEC, the [Security Vocabulary](https://www.w3.org/TR/vc-data-integrity/) for proofs and verification methods, without deprecated terms;
 - SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
 - SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
 - SKOS, the [Simple Knowledge Organization System](https://www.w3.org/TR/skos-reference/), and SKOSXL, its [extension for labels](https://www.w3.org/TR/skos-reference/#xl);
@@ -76,7 +77,7 @@ The `w3` module contains:
 - VS, the [vocabulary for the status of vocabulary terms](https://www.w3.org/2003/06/sw-vocab-status/note), such as stable or testing.
 
 ```ts
-import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CRED, CSVW, DCAT, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SEC, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);
