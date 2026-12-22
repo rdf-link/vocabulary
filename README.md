@@ -71,10 +71,11 @@ The `w3` module contains:
 - SSN, the [Semantic Sensor Network Ontology](https://www.w3.org/TR/vocab-ssn/), with its core terms in SOSA and its system capabilities in SSN_SYSTEM, each with its own namespace;
 - TIME, the [OWL-Time](https://www.w3.org/TR/owl-time/) ontology, without deprecated terms;
 - VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms;
-- VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
+- VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/);
+- VS, the [vocabulary for the status of vocabulary terms](https://www.w3.org/2003/06/sw-vocab-status/note), such as stable or testing.
 
 ```ts
-import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ACL, ACP, ADMS, AS, CSVW, DCAT, DQV, EARL, FORMATS, GEOP, LDP, LOCN, MF, OA, ODRL, ORG, PROV, QB, RR, SD, SHACL, SHT, SKOS, SKOSXL, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, VCARD, VOID, VS } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

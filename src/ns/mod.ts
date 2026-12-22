@@ -54,4 +54,5 @@ export * from "./time.js";
 export * from "./vann.js";
 export * from "./vcard.js";
 export * from "./void.js";
+export * from "./vs.js";
 export * from "./xsd.js";

@@ -152,6 +152,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.VOID.terms).length, 31);
     })
 
+    it("has VS vocabulary", () => {
+        assert.equal(NS.VS.iri, "http://www.w3.org/2003/06/sw-vocab-status/ns#");
+        assert.equal(NS.VS.prefix, "vs");
+        assert.equal(Object.keys(NS.VS.terms).length, 3);
+    })
+
     it("has BIBO vocabulary", () => {
         assert.equal(NS.BIBO.iri, "http://purl.org/ontology/bibo/");
         assert.equal(NS.BIBO.prefix, "bibo");

@@ -31,3 +31,4 @@ export * from "./ssn_system.js";
 export * from "./time.js";
 export * from "./vcard.js";
 export * from "./void.js";
+export * from "./vs.js";
