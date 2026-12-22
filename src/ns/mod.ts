@@ -1,3 +1,4 @@
+export * from "./as.js";
 export * from "./dc.js";
 export * from "./dcat.js";
 export * from "./doap.js";

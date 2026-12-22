@@ -36,6 +36,7 @@ console.log(FOAF.knows);
 ```
 
 The `w3` module contains:
+- AS, the [Activity Streams 2.0](https://www.w3.org/TR/activitystreams-vocabulary/) vocabulary, including [ActivityPub](https://www.w3.org/TR/activitypub/) terms (excludes deprecated terms);
 - DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
 - DQV, the [Data Quality Vocabulary](https://www.w3.org/TR/vocab-dqv/);
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
@@ -50,7 +51,7 @@ The `w3` module contains:
 - VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms.
 
 ```ts
-import { DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
+import { AS, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);
