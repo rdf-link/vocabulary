@@ -12,6 +12,7 @@ export * from "./geop.js";
 export * from "./mf.js";
 export * from "./odrl.js";
 export * from "./ontology.js";
+export * from "./org.js";
 export * from "./owl.js";
 export * from "./prov.js";
 export * from "./qb.js";
