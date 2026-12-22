@@ -170,6 +170,54 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.QB.terms).length, 36);
     })
 
+    it("has SDMX vocabulary", () => {
+        assert.equal(NS.SDMX.iri, "http://purl.org/linked-data/sdmx#");
+        assert.equal(NS.SDMX.prefix, "sdmx");
+        assert.equal(Object.keys(NS.SDMX.terms).length, 14);
+    })
+
+    it("has SDMX_ATTRIBUTE vocabulary", () => {
+        assert.equal(NS.SDMX_ATTRIBUTE.iri, "http://purl.org/linked-data/sdmx/2009/attribute#");
+        assert.equal(NS.SDMX_ATTRIBUTE.prefix, "sdmx-attribute");
+        assert.equal(Object.keys(NS.SDMX_ATTRIBUTE.terms).length, 125);
+    })
+
+    it("has SDMX_CODE vocabulary", () => {
+        assert.equal(NS.SDMX_CODE.iri, "http://purl.org/linked-data/sdmx/2009/code#");
+        assert.equal(NS.SDMX_CODE.prefix, "sdmx-code");
+        assert.equal(Object.keys(NS.SDMX_CODE.terms).length, 84);
+    })
+
+    it("has SDMX_CONCEPT vocabulary", () => {
+        assert.equal(NS.SDMX_CONCEPT.iri, "http://purl.org/linked-data/sdmx/2009/concept#");
+        assert.equal(NS.SDMX_CONCEPT.prefix, "sdmx-concept");
+        assert.equal(Object.keys(NS.SDMX_CONCEPT.terms).length, 136);
+    })
+
+    it("has SDMX_DIMENSION vocabulary", () => {
+        assert.equal(NS.SDMX_DIMENSION.iri, "http://purl.org/linked-data/sdmx/2009/dimension#");
+        assert.equal(NS.SDMX_DIMENSION.prefix, "sdmx-dimension");
+        assert.equal(Object.keys(NS.SDMX_DIMENSION.terms).length, 10);
+    })
+
+    it("has SDMX_MEASURE vocabulary", () => {
+        assert.equal(NS.SDMX_MEASURE.iri, "http://purl.org/linked-data/sdmx/2009/measure#");
+        assert.equal(NS.SDMX_MEASURE.prefix, "sdmx-measure");
+        assert.equal(Object.keys(NS.SDMX_MEASURE.terms).length, 7);
+    })
+
+    it("has SDMX_METADATA vocabulary", () => {
+        assert.equal(NS.SDMX_METADATA.iri, "http://purl.org/linked-data/sdmx/2009/metadata#");
+        assert.equal(NS.SDMX_METADATA.prefix, "sdmx-metadata");
+        assert.equal(Object.keys(NS.SDMX_METADATA.terms).length, 136);
+    })
+
+    it("has SDMX_SUBJECT vocabulary", () => {
+        assert.equal(NS.SDMX_SUBJECT.iri, "http://purl.org/linked-data/sdmx/2009/subject#");
+        assert.equal(NS.SDMX_SUBJECT.prefix, "sdmx-subject");
+        assert.equal(Object.keys(NS.SDMX_SUBJECT.terms).length, 42);
+    })
+
     it("has SHACL vocabulary", () => {
         assert.equal(NS.SHACL.iri, "http://www.w3.org/ns/shacl#");
         assert.equal(NS.SHACL.prefix, "shacl");

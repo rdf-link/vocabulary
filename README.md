@@ -26,10 +26,11 @@ The `other` module contains:
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
 - GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function, rule and Simple Features geometry type vocabularies, which have their own namespaces;
 - ONTOLOGY, the RDF Link ontology vocabulary;
-- SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`.
+- SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`;
+- SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT.
 
 ```ts
-import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA } from "@rdf-link/vocabulary/other";
+import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

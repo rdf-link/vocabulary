@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA } from "@rdf-link/vocabulary/other";
+import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT } from "@rdf-link/vocabulary/other";
 
 describe("Other vocabularies", async () => {
     it("FOAF has 17 terms", () => {
@@ -26,5 +26,37 @@ describe("Other vocabularies", async () => {
 
     it("SCHEMA has 2928 terms", () => {
         assert.equal(Object.keys(SCHEMA).length, 2928);
+    })
+
+    it("SDMX has 14 terms", () => {
+        assert.equal(Object.keys(SDMX).length, 14);
+    })
+
+    it("SDMX_ATTRIBUTE has 125 terms", () => {
+        assert.equal(Object.keys(SDMX_ATTRIBUTE).length, 125);
+    })
+
+    it("SDMX_CODE has 84 terms", () => {
+        assert.equal(Object.keys(SDMX_CODE).length, 84);
+    })
+
+    it("SDMX_CONCEPT has 136 terms", () => {
+        assert.equal(Object.keys(SDMX_CONCEPT).length, 136);
+    })
+
+    it("SDMX_DIMENSION has 10 terms", () => {
+        assert.equal(Object.keys(SDMX_DIMENSION).length, 10);
+    })
+
+    it("SDMX_MEASURE has 7 terms", () => {
+        assert.equal(Object.keys(SDMX_MEASURE).length, 7);
+    })
+
+    it("SDMX_METADATA has 136 terms", () => {
+        assert.equal(Object.keys(SDMX_METADATA).length, 136);
+    })
+
+    it("SDMX_SUBJECT has 42 terms", () => {
+        assert.equal(Object.keys(SDMX_SUBJECT).length, 42);
     })
 })

@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, ADMS, AS, CSVW, DCAT, DQV, EARL, DC, DOAP, GEO, ONTOLOGY, SCHEMA, GEOP, MF, ODRL, PROV, QB, SHACL, SHT, SRLT, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, ADMS, AS, CSVW, DCAT, DQV, EARL, DC, DOAP, GEO, ONTOLOGY, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, GEOP, MF, ODRL, PROV, QB, SHACL, SHT, SRLT, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 29);
+        assert.equal(Object.keys(NS).length, 37);
     })
 
     it("exports core vocabularies", () => {
@@ -22,6 +22,14 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(GEO).length, 65);
         assert.equal(Object.keys(ONTOLOGY).length, 19);
         assert.equal(Object.keys(SCHEMA).length, 2928);
+        assert.equal(Object.keys(SDMX).length, 14);
+        assert.equal(Object.keys(SDMX_ATTRIBUTE).length, 125);
+        assert.equal(Object.keys(SDMX_CODE).length, 84);
+        assert.equal(Object.keys(SDMX_CONCEPT).length, 136);
+        assert.equal(Object.keys(SDMX_DIMENSION).length, 10);
+        assert.equal(Object.keys(SDMX_MEASURE).length, 7);
+        assert.equal(Object.keys(SDMX_METADATA).length, 136);
+        assert.equal(Object.keys(SDMX_SUBJECT).length, 42);
     })
 
     it("export w3 vocabularies", () => {
