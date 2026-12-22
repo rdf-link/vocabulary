@@ -176,6 +176,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.GEOP.terms).length, 7);
     })
 
+    it("has LDP vocabulary", () => {
+        assert.equal(NS.LDP.iri, "http://www.w3.org/ns/ldp#");
+        assert.equal(NS.LDP.prefix, "ldp");
+        assert.equal(Object.keys(NS.LDP.terms).length, 28);
+    })
+
     it("has MF vocabulary", () => {
         assert.equal(NS.MF.iri, "http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#");
         assert.equal(NS.MF.prefix, "mf");

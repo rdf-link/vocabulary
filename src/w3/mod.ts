@@ -7,6 +7,7 @@ export * from "./dcat.js";
 export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./geop.js";
+export * from "./ldp.js";
 export * from "./mf.js";
 export * from "./oa.js";
 export * from "./odrl.js";

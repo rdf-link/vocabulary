@@ -11,6 +11,7 @@ export * from "./earl.js";
 export * from "./foaf.js";
 export * from "./geo.js";
 export * from "./geop.js";
+export * from "./ldp.js";
 export * from "./mf.js";
 export * from "./oa.js";
 export * from "./odrl.js";
