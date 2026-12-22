@@ -86,6 +86,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.DCAT.terms).length, 52);
     })
 
+    it("has DID vocabulary", () => {
+        assert.equal(NS.DID.iri, "https://www.w3.org/ns/did#");
+        assert.equal(NS.DID.prefix, "did");
+        assert.equal(Object.keys(NS.DID.terms).length, 5);
+    })
+
     it("has DQV vocabulary", () => {
         assert.equal(NS.DQV.iri, "http://www.w3.org/ns/dqv#");
         assert.equal(NS.DQV.prefix, "dqv");

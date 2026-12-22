@@ -8,6 +8,7 @@ export * from "./cred.js";
 export * from "./csvw.js";
 export * from "./dc.js";
 export * from "./dcat.js";
+export * from "./did.js";
 export * from "./doap.js";
 export * from "./dqv.js";
 export * from "./earl.js";

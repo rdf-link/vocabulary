@@ -5,6 +5,7 @@ export * from "./as.js";
 export * from "./cred.js";
 export * from "./csvw.js";
 export * from "./dcat.js";
+export * from "./did.js";
 export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./formats.js";
