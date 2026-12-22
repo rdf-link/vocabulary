@@ -1,4 +1,5 @@
 export * from "./as.js";
+export * from "./csvw.js";
 export * from "./dcat.js";
 export * from "./dqv.js";
 export * from "./earl.js";

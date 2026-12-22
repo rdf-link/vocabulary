@@ -50,6 +50,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.AS.terms).length, 137);
     })
 
+    it("has CSVW vocabulary", () => {
+        assert.equal(NS.CSVW.iri, "http://www.w3.org/ns/csvw#");
+        assert.equal(NS.CSVW.prefix, "csvw");
+        assert.equal(Object.keys(NS.CSVW.terms).length, 83);
+    })
+
     it("has DCAT vocabulary", () => {
         assert.equal(NS.DCAT.iri, "http://www.w3.org/ns/dcat#");
         assert.equal(NS.DCAT.prefix, "dcat");
