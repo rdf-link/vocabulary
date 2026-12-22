@@ -36,12 +36,12 @@ console.log(FOAF.knows);
 The `w3` module contains:
 - EARL, SKOS and SKOSXL;
 - MF, the W3C test manifest vocabulary;
-- SH, the SHACL vocabulary, including SHACL 1.2 terms still under development;
+- SHACL, including SHACL 1.2 terms still under development;
 - SHT and SRLT, the SHACL and SPARQL-RL test suite vocabularies, which have no published definition and follow the terms used by the test suites;
 - VCARD, without deprecated terms.
 
 ```ts
-import { EARL, MF, SH, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
+import { EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

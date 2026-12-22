@@ -92,10 +92,10 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.MF.terms).length, 37);
     })
 
-    it("has SH vocabulary", () => {
-        assert.equal(NS.SH.iri, "http://www.w3.org/ns/shacl#");
-        assert.equal(NS.SH.prefix, "sh");
-        assert.equal(Object.keys(NS.SH.terms).length, 219);
+    it("has SHACL vocabulary", () => {
+        assert.equal(NS.SHACL.iri, "http://www.w3.org/ns/shacl#");
+        assert.equal(NS.SHACL.prefix, "shacl");
+        assert.equal(Object.keys(NS.SHACL.terms).length, 219);
     })
 
     it("has SHT vocabulary", () => {

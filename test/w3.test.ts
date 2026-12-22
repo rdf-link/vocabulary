@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { EARL, MF, SH, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
+import { EARL, MF, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
     it("EARL has 34 terms", () => {
@@ -24,8 +24,8 @@ describe("W3 vocabularies", async () => {
         assert.equal(Object.keys(MF).length, 37);
     })
 
-    it("SH has 219 terms", () => {
-        assert.equal(Object.keys(SH).length, 219);
+    it("SHACL has 219 terms", () => {
+        assert.equal(Object.keys(SHACL).length, 219);
     })
 
     it("SHT has 33 terms", () => {

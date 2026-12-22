@@ -7,7 +7,7 @@ export * from "./ontology.js";
 export * from "./owl.js";
 export * from "./rdf.js";
 export * from "./rdfs.js";
-export * from "./sh.js";
+export * from "./shacl.js";
 export * from "./sht.js";
 export * from "./skos.js";
 export * from "./skosxl.js";

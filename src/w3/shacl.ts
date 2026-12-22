@@ -1,7 +1,7 @@
 // See also: https://www.w3.org/TR/shacl/
 // Follows https://www.w3.org/ns/shacl, which includes SHACL 1.2 terms still under development
 // Excludes deprecated terms without a type and declarations of constraint component parameters
-export const SH = {
+export const SHACL = {
     // Classes
     AbstractResult: "http://www.w3.org/ns/shacl#AbstractResult",
     ConstraintComponent: "http://www.w3.org/ns/shacl#ConstraintComponent",
