@@ -40,10 +40,11 @@ The `w3` module contains:
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
 - SHACL, including SHACL 1.2 terms still under development;
 - SHT and SRLT, the SHACL and SPARQL-RL test suite vocabularies, which have no published definition and follow the terms used by the test suites;
+- TIME, the [OWL-Time](https://www.w3.org/TR/owl-time/) ontology, without deprecated terms;
 - VCARD, without deprecated terms.
 
 ```ts
-import { DCAT, EARL, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, EARL, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

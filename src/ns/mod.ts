@@ -14,5 +14,6 @@ export * from "./sht.js";
 export * from "./skos.js";
 export * from "./skosxl.js";
 export * from "./srlt.js";
+export * from "./time.js";
 export * from "./vcard.js";
 export * from "./xsd.js";

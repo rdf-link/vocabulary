@@ -68,6 +68,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SKOSXL.terms).length, 6);
     })
 
+    it("has TIME vocabulary", () => {
+        assert.equal(NS.TIME.iri, "http://www.w3.org/2006/time#");
+        assert.equal(NS.TIME.prefix, "time");
+        assert.equal(Object.keys(NS.TIME.terms).length, 91);
+    })
+
     it("has VCARD vocabulary", () => {
         assert.equal(NS.VCARD.iri, "http://www.w3.org/2006/vcard/ns#");
         assert.equal(NS.VCARD.prefix, "vcard");
