@@ -3,6 +3,7 @@ export * from "./dcat.js";
 export * from "./doap.js";
 export * from "./earl.js";
 export * from "./foaf.js";
+export * from "./geop.js";
 export * from "./mf.js";
 export * from "./ontology.js";
 export * from "./owl.js";

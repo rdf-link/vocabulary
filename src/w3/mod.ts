@@ -1,5 +1,6 @@
 export * from "./dcat.js";
 export * from "./earl.js";
+export * from "./geop.js";
 export * from "./mf.js";
 export * from "./prov.js";
 export * from "./shacl.js";

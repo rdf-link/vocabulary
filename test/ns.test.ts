@@ -98,6 +98,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.ONTOLOGY.terms).length, 19);
     })
 
+    it("has GEOP vocabulary", () => {
+        assert.equal(NS.GEOP.iri, "http://www.w3.org/2003/01/geo/wgs84_pos#");
+        assert.equal(NS.GEOP.prefix, "geop");
+        assert.equal(Object.keys(NS.GEOP.terms).length, 7);
+    })
+
     it("has MF vocabulary", () => {
         assert.equal(NS.MF.iri, "http://www.w3.org/2001/sw/DataAccess/tests/test-manifest#");
         assert.equal(NS.MF.prefix, "mf");

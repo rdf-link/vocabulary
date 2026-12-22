@@ -1,7 +1,7 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { DCAT, EARL, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, EARL, GEOP, MF, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
     it("DCAT has 52 terms", () => {
@@ -26,6 +26,10 @@ describe("W3 vocabularies", async () => {
 
     it("VCARD has 128 terms", () => {
         assert.equal(Object.keys(VCARD).length, 128);
+    })
+
+    it("GEOP has 7 terms", () => {
+        assert.equal(Object.keys(GEOP).length, 7);
     })
 
     it("MF has 37 terms", () => {
