@@ -8,6 +8,7 @@ export * from "./geop.js";
 export * from "./mf.js";
 export * from "./odrl.js";
 export * from "./prov.js";
+export * from "./qb.js";
 export * from "./shacl.js";
 export * from "./sht.js";
 export * from "./skos.js";

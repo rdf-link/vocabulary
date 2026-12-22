@@ -14,6 +14,7 @@ export * from "./odrl.js";
 export * from "./ontology.js";
 export * from "./owl.js";
 export * from "./prov.js";
+export * from "./qb.js";
 export * from "./rdf.js";
 export * from "./rdfs.js";
 export * from "./schema.js";

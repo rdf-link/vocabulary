@@ -46,6 +46,7 @@ The `w3` module contains:
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
 - ODRL, the [Open Digital Rights Language](https://www.w3.org/TR/odrl-vocab/) (version 2.2), without deprecated terms;
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
+- QB, the [RDF Data Cube](https://www.w3.org/TR/vocab-data-cube/) vocabulary;
 - SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
 - SHT and SRLT, the [SHACL](https://github.com/w3c/data-shapes) and [SPARQL-RL](https://github.com/w3c/data-shapes/tree/gh-pages/shacl12-test-suite/tests/sparql-rl) test suite vocabularies, which have no published definition and follow the terms used by the test suites;
 - SKOS, the [Simple Knowledge Organization System](https://www.w3.org/TR/skos-reference/), and SKOSXL, its [extension for labels](https://www.w3.org/TR/skos-reference/#xl);
@@ -54,7 +55,7 @@ The `w3` module contains:
 - VOID, the [Vocabulary of Interlinked Datasets](https://www.w3.org/TR/void/).
 
 ```ts
-import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, QB, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

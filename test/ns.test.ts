@@ -164,6 +164,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SCHEMA.terms).length, 2928);
     })
 
+    it("has QB vocabulary", () => {
+        assert.equal(NS.QB.iri, "http://purl.org/linked-data/cube#");
+        assert.equal(NS.QB.prefix, "qb");
+        assert.equal(Object.keys(NS.QB.terms).length, 36);
+    })
+
     it("has SHACL vocabulary", () => {
         assert.equal(NS.SHACL.iri, "http://www.w3.org/ns/shacl#");
         assert.equal(NS.SHACL.prefix, "shacl");
