@@ -2,6 +2,7 @@ export * from "./acl.js";
 export * from "./acp.js";
 export * from "./adms.js";
 export * from "./as.js";
+export * from "./bibo.js";
 export * from "./csvw.js";
 export * from "./dc.js";
 export * from "./dcat.js";

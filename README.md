@@ -21,6 +21,7 @@ console.log(RDF.type);
 ```
 
 The `other` module contains:
+- BIBO, the [Bibliographic Ontology](https://www.dublincore.org/specifications/bibo/bibo/), without deprecated terms;
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
 - DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
@@ -30,7 +31,7 @@ The `other` module contains:
 - SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT.
 
 ```ts
-import { DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT } from "@rdf-link/vocabulary/other";
+import { BIBO, DC, DOAP, FOAF, GEO, ONTOLOGY, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

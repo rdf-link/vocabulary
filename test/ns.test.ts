@@ -146,6 +146,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.VOID.terms).length, 31);
     })
 
+    it("has BIBO vocabulary", () => {
+        assert.equal(NS.BIBO.iri, "http://purl.org/ontology/bibo/");
+        assert.equal(NS.BIBO.prefix, "bibo");
+        assert.equal(Object.keys(NS.BIBO.terms).length, 137);
+    })
+
     it("has DC vocabulary", () => {
         assert.equal(NS.DC.iri, "http://purl.org/dc/terms/");
         assert.equal(NS.DC.prefix, "dc");
