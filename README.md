@@ -24,10 +24,11 @@ The `other` module contains:
 - DC, the [DCMI Metadata Terms](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/) (`http://purl.org/dc/terms/`, often prefixed `dcterms`), not the legacy `http://purl.org/dc/elements/1.1/`;
 - DOAP, the [Description of a Project](https://github.com/ewilderj/doap) vocabulary;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
+- GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function, rule and Simple Features geometry type vocabularies, which have their own namespaces;
 - ONTOLOGY, the RDF Link ontology vocabulary.
 
 ```ts
-import { DC, DOAP, FOAF, ONTOLOGY } from "@rdf-link/vocabulary/other";
+import { DC, DOAP, FOAF, GEO, ONTOLOGY } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);
@@ -36,7 +37,7 @@ console.log(FOAF.knows);
 The `w3` module contains:
 - DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
-- GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, a prefix it shares with OGC GeoSPARQL;
+- GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
 - PROV, limited to the classes and properties of the [PROV-O](https://www.w3.org/TR/prov-o/) provenance ontology;
 - SHACL, the [Shapes Constraint Language](https://www.w3.org/TR/shacl/), including [SHACL 1.2](https://www.w3.org/TR/shacl12-core/) terms still under development;
