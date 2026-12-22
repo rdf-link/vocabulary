@@ -35,6 +35,7 @@ export * from "./shacl.js";
 export * from "./sht.js";
 export * from "./skos.js";
 export * from "./skosxl.js";
+export * from "./solid.js";
 export * from "./sosa.js";
 export * from "./srlt.js";
 export * from "./ssn.js";

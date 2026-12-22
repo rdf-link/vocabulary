@@ -1,0 +1,38 @@
+// See also: https://www.w3.org/ns/solid/terms
+// Excludes inbox, deprecated in favour of http://www.w3.org/ns/ldp#inbox
+export const SOLID = {
+    // Classes
+    Account: "http://www.w3.org/ns/solid/terms#Account",
+    Inbox: "http://www.w3.org/ns/solid/terms#Inbox",
+    InsertDeletePatch: "http://www.w3.org/ns/solid/terms#InsertDeletePatch",
+    ListedDocument: "http://www.w3.org/ns/solid/terms#ListedDocument",
+    Notification: "http://www.w3.org/ns/solid/terms#Notification",
+    Patch: "http://www.w3.org/ns/solid/terms#Patch",
+    Timeline: "http://www.w3.org/ns/solid/terms#Timeline",
+    TypeIndex: "http://www.w3.org/ns/solid/terms#TypeIndex",
+    TypeRegistration: "http://www.w3.org/ns/solid/terms#TypeRegistration",
+    UnlistedDocument: "http://www.w3.org/ns/solid/terms#UnlistedDocument",
+    // Properties
+    account: "http://www.w3.org/ns/solid/terms#account",
+    deletes: "http://www.w3.org/ns/solid/terms#deletes",
+    forClass: "http://www.w3.org/ns/solid/terms#forClass",
+    inserts: "http://www.w3.org/ns/solid/terms#inserts",
+    instance: "http://www.w3.org/ns/solid/terms#instance",
+    instanceContainer: "http://www.w3.org/ns/solid/terms#instanceContainer",
+    loginEndpoint: "http://www.w3.org/ns/solid/terms#loginEndpoint",
+    logoutEndpoint: "http://www.w3.org/ns/solid/terms#logoutEndpoint",
+    notification: "http://www.w3.org/ns/solid/terms#notification",
+    oidcIssuer: "http://www.w3.org/ns/solid/terms#oidcIssuer",
+    owner: "http://www.w3.org/ns/solid/terms#owner",
+    patches: "http://www.w3.org/ns/solid/terms#patches",
+    privateLabelIndex: "http://www.w3.org/ns/solid/terms#privateLabelIndex",
+    privateTypeIndex: "http://www.w3.org/ns/solid/terms#privateTypeIndex",
+    publicTypeIndex: "http://www.w3.org/ns/solid/terms#publicTypeIndex",
+    read: "http://www.w3.org/ns/solid/terms#read",
+    storageDescription: "http://www.w3.org/ns/solid/terms#storageDescription",
+    storageQuota: "http://www.w3.org/ns/solid/terms#storageQuota",
+    storageUsage: "http://www.w3.org/ns/solid/terms#storageUsage",
+    timeline: "http://www.w3.org/ns/solid/terms#timeline",
+    typeIndex: "http://www.w3.org/ns/solid/terms#typeIndex",
+    where: "http://www.w3.org/ns/solid/terms#where",
+} as const;

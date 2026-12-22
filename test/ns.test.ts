@@ -104,6 +104,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SKOSXL.terms).length, 6);
     })
 
+    it("has SOLID vocabulary", () => {
+        assert.equal(NS.SOLID.iri, "http://www.w3.org/ns/solid/terms#");
+        assert.equal(NS.SOLID.prefix, "solid");
+        assert.equal(Object.keys(NS.SOLID.terms).length, 32);
+    })
+
     it("has SOSA vocabulary", () => {
         assert.equal(NS.SOSA.iri, "http://www.w3.org/ns/sosa/");
         assert.equal(NS.SOSA.prefix, "sosa");
