@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, AS, CSVW, DCAT, DQV, EARL, DC, DOAP, GEO, ONTOLOGY, SCHEMA, GEOP, MF, ODRL, PROV, SHACL, SHT, SRLT, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, ADMS, AS, CSVW, DCAT, DQV, EARL, DC, DOAP, GEO, ONTOLOGY, SCHEMA, GEOP, MF, ODRL, PROV, SHACL, SHT, SRLT, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 27);
+        assert.equal(Object.keys(NS).length, 28);
     })
 
     it("exports core vocabularies", () => {
@@ -25,6 +25,7 @@ describe("@rdf-link/vocabulary", async () => {
     })
 
     it("export w3 vocabularies", () => {
+        assert.equal(Object.keys(ADMS).length, 17);
         assert.equal(Object.keys(AS).length, 137);
         assert.equal(Object.keys(CSVW).length, 83);
         assert.equal(Object.keys(DCAT).length, 52);

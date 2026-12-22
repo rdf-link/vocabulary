@@ -1,9 +1,13 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { AS, CSVW, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
+import { ADMS, AS, CSVW, DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD, VOID } from "@rdf-link/vocabulary/w3";
 
 describe("W3 vocabularies", async () => {
+    it("ADMS has 17 terms", () => {
+        assert.equal(Object.keys(ADMS).length, 17);
+    })
+
     it("AS has 137 terms", () => {
         assert.equal(Object.keys(AS).length, 137);
     })
