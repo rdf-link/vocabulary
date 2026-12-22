@@ -37,6 +37,7 @@ console.log(FOAF.knows);
 
 The `w3` module contains:
 - DCAT, the [Data Catalog Vocabulary](https://www.w3.org/TR/vocab-dcat-3/) (version 3);
+- DQV, the [Data Quality Vocabulary](https://www.w3.org/TR/vocab-dqv/);
 - EARL, the [Evaluation and Report Language](https://www.w3.org/TR/EARL10-Schema/);
 - GEOP, the [WGS84 Geo Positioning](https://www.w3.org/2003/01/geo/) vocabulary (`http://www.w3.org/2003/01/geo/wgs84_pos#`), often prefixed `geo`, which this library uses for OGC GeoSPARQL;
 - MF, the W3C [test manifest](https://www.w3.org/2001/sw/DataAccess/tests/test-manifest) vocabulary;
@@ -49,7 +50,7 @@ The `w3` module contains:
 - VCARD, the [vCard ontology](https://www.w3.org/TR/vcard-rdf/), without deprecated terms.
 
 ```ts
-import { DCAT, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
+import { DCAT, DQV, EARL, GEOP, MF, ODRL, PROV, SHACL, SHT, SKOS, SKOSXL, SRLT, TIME, VCARD } from "@rdf-link/vocabulary/w3";
 
 // Logs: http://www.w3.org/2004/02/skos/core#broader
 console.log(SKOS.broader);

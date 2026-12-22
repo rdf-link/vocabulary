@@ -1,6 +1,7 @@
 export * from "./dc.js";
 export * from "./dcat.js";
 export * from "./doap.js";
+export * from "./dqv.js";
 export * from "./earl.js";
 export * from "./foaf.js";
 export * from "./geo.js";
