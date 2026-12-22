@@ -92,6 +92,24 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.SKOSXL.terms).length, 6);
     })
 
+    it("has SOSA vocabulary", () => {
+        assert.equal(NS.SOSA.iri, "http://www.w3.org/ns/sosa/");
+        assert.equal(NS.SOSA.prefix, "sosa");
+        assert.equal(Object.keys(NS.SOSA.terms).length, 36);
+    })
+
+    it("has SSN vocabulary", () => {
+        assert.equal(NS.SSN.iri, "http://www.w3.org/ns/ssn/");
+        assert.equal(NS.SSN.prefix, "ssn");
+        assert.equal(Object.keys(NS.SSN.terms).length, 21);
+    })
+
+    it("has SSN_SYSTEM vocabulary", () => {
+        assert.equal(NS.SSN_SYSTEM.iri, "http://www.w3.org/ns/ssn/systems/");
+        assert.equal(NS.SSN_SYSTEM.prefix, "ssn-system");
+        assert.equal(Object.keys(NS.SSN_SYSTEM.terms).length, 31);
+    })
+
     it("has TIME vocabulary", () => {
         assert.equal(NS.TIME.iri, "http://www.w3.org/2006/time#");
         assert.equal(NS.TIME.prefix, "time");
