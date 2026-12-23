@@ -12,6 +12,10 @@
       "types": "./dist/core/mod.d.ts",
       "default": "./dist/core/mod.js"
     },
+    "./link": {
+      "types": "./dist/link/mod.d.ts",
+      "default": "./dist/link/mod.js"
+    },
     "./ns": {
       "types": "./dist/ns/mod.d.ts",
       "default": "./dist/ns/mod.js"

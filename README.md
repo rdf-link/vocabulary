@@ -20,6 +20,18 @@ import { RDF, RDFS, OWL, XSD } from "@rdf-link/vocabulary/core";
 console.log(RDF.type);
 ```
 
+The `link` module contains the RDF Link vocabularies:
+- ONTOLOGY, the RDF Link ontology vocabulary;
+- PAGE, the RDF Link page vocabulary for describing web pages, such as in their front matter;
+- SITE, the RDF Link site vocabulary for describing websites, such as in their configuration.
+
+```ts
+import { ONTOLOGY, PAGE, SITE } from "@rdf-link/vocabulary/link";
+
+// Logs: https://ns.rdf.link/ontology/Ontology
+console.log(ONTOLOGY.Ontology);
+```
+
 The `other` module contains:
 - BIBO, the [Bibliographic Ontology](https://www.dublincore.org/specifications/bibo/bibo/), without deprecated terms;
 - CC, the [Creative Commons Rights Expression Language](https://creativecommons.org/ns);
@@ -28,7 +40,6 @@ The `other` module contains:
 - DPROD, the [Data Product Ontology](https://ekgf.org/dprod/) (version 1.0), which extends `DCAT` to describe data products;
 - FOAF, the [Friend of a Friend](http://xmlns.com/foaf/spec/) vocabulary, limited to terms with status "stable" and `name`;
 - GEO, the OGC [GeoSPARQL](https://docs.ogc.org/is/22-047r1/22-047r1.html) 1.1 ontology, without its function and rule vocabularies, which have their own namespaces. Its Simple Features geometry types are in `SF`;
-- ONTOLOGY, the RDF Link ontology vocabulary;
 - RML, the [RDF Mapping Language](https://kg-construct.github.io/rml-core/spec/docs/) (`http://w3id.org/rml/`), still under development, not the earlier `http://semweb.mmlab.be/ns/rml#`;
 - SCHEMA, the [Schema.org](https://schema.org/docs/schemas.html) 30.1 vocabulary, including pending terms but not superseded ones. It uses `https://schema.org/`, the form Schema.org prefers, whereas the Schema.org JSON-LD context expands terms to `http://schema.org/`;
 - SDMX, the [SDMX-RDF](https://github.com/UKGovLD/publishing-statistical-data) vocabulary for statistical data, which extends the RDF Data Cube vocabulary (`QB`), and its companion vocabularies, each with its own namespace: SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA and SDMX_SUBJECT;
@@ -37,7 +48,7 @@ The `other` module contains:
 - VANN, the [vocabulary for annotating vocabulary descriptions](https://vocab.org/vann/), such as their preferred prefix.
 
 ```ts
-import { BIBO, CC, DC, DOAP, DPROD, FOAF, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN } from "@rdf-link/vocabulary/other";
+import { BIBO, CC, DC, DOAP, DPROD, FOAF, GEO, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN } from "@rdf-link/vocabulary/other";
 
 // Logs: http://xmlns.com/foaf/0.1/knows
 console.log(FOAF.knows);

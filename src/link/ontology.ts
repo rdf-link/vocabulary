@@ -2,9 +2,16 @@
 export const ONTOLOGY = {
     // Classes
     Ontology: "https://ns.rdf.link/ontology/Ontology",
+    OntologyContributor: "https://ns.rdf.link/ontology/OntologyContributor",
     OntologyCreator: "https://ns.rdf.link/ontology/OntologyCreator",
+    OntologyPublisher: "https://ns.rdf.link/ontology/OntologyPublisher",
     // Properties
     backwardCompatibleWith: "https://ns.rdf.link/ontology/backwardCompatibleWith",
+    citation: "https://ns.rdf.link/ontology/citation",
+    contributor: "https://ns.rdf.link/ontology/contributor",
+    contributorName: "https://ns.rdf.link/ontology/contributorName",
+    copyrightNotice: "https://ns.rdf.link/ontology/copyrightNotice",
+    created: "https://ns.rdf.link/ontology/created",
     creator: "https://ns.rdf.link/ontology/creator",
     creatorName: "https://ns.rdf.link/ontology/creatorName",
     description: "https://ns.rdf.link/ontology/description",
@@ -19,6 +26,9 @@ export const ONTOLOGY = {
     preferredNamespacePrefix: "https://ns.rdf.link/ontology/preferredNamespacePrefix",
     preferredNamespaceUri: "https://ns.rdf.link/ontology/preferredNamespaceUri",
     priorVersion: "https://ns.rdf.link/ontology/priorVersion",
+    publisher: "https://ns.rdf.link/ontology/publisher",
+    publisherName: "https://ns.rdf.link/ontology/publisherName",
+    replaces: "https://ns.rdf.link/ontology/replaces",
     testManifest: "https://ns.rdf.link/ontology/testManifest",
     title: "https://ns.rdf.link/ontology/title",
 } as const;

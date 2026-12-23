@@ -8,6 +8,9 @@ export * as NS from "./ns/mod.js";
 // Core RDF vocabularies
 export * from "./core/mod.js";
 
+// RDF Link vocabularies
+export * from "./link/mod.js";
+
 // W3C RDF vocabularies
 export * from "./w3/mod.js"
 

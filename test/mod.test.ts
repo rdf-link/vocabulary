@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DOAP, DPROD, GEO, ONTOLOGY, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DOAP, DPROD, GEO, ONTOLOGY, PAGE, SITE, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 65);
+        assert.equal(Object.keys(NS).length, 67);
     })
 
     it("exports core vocabularies", () => {
@@ -13,6 +13,12 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(RDFS).length, 15);
         assert.equal(Object.keys(OWL).length, 77);
         assert.equal(Object.keys(XSD).length, 39);
+    })
+
+    it("exports link vocabularies", () => {
+        assert.equal(Object.keys(ONTOLOGY).length, 29);
+        assert.equal(Object.keys(PAGE).length, 49);
+        assert.equal(Object.keys(SITE).length, 23);
     })
 
     it("export other vocabularies", () => {
@@ -23,7 +29,6 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(DOAP).length, 56);
         assert.equal(Object.keys(DPROD).length, 19);
         assert.equal(Object.keys(GEO).length, 65);
-        assert.equal(Object.keys(ONTOLOGY).length, 19);
         assert.equal(Object.keys(RML).length, 136);
         assert.equal(Object.keys(SCHEMA).length, 2928);
         assert.equal(Object.keys(SDMX).length, 14);
