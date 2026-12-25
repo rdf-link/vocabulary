@@ -215,13 +215,13 @@ describe("NS", async () => {
     it("has PAGE vocabulary", () => {
         assert.equal(NS.PAGE.iri, "https://ns.rdf.link/page/");
         assert.equal(NS.PAGE.prefix, "page");
-        assert.equal(Object.keys(NS.PAGE.terms).length, 49);
+        assert.equal(Object.keys(NS.PAGE.terms).length, 52);
     })
 
     it("has SITE vocabulary", () => {
         assert.equal(NS.SITE.iri, "https://ns.rdf.link/site/");
         assert.equal(NS.SITE.prefix, "site");
-        assert.equal(Object.keys(NS.SITE.terms).length, 23);
+        assert.equal(Object.keys(NS.SITE.terms).length, 26);
     })
 
     it("has FORMATS vocabulary", () => {

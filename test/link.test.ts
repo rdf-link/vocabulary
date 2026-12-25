@@ -8,11 +8,11 @@ describe("RDF Link vocabularies", async () => {
         assert.equal(Object.keys(ONTOLOGY).length, 29);
     })
 
-    it("PAGE has 49 terms", () => {
-        assert.equal(Object.keys(PAGE).length, 49);
+    it("PAGE has 52 terms", () => {
+        assert.equal(Object.keys(PAGE).length, 52);
     })
 
-    it("SITE has 23 terms", () => {
-        assert.equal(Object.keys(SITE).length, 23);
+    it("SITE has 26 terms", () => {
+        assert.equal(Object.keys(SITE).length, 26);
     })
 })
