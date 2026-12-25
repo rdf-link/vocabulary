@@ -16,6 +16,7 @@ export const SITE = {
     headerNavigation: "https://ns.rdf.link/site/headerNavigation",
     image: "https://ns.rdf.link/site/image",
     imageDescription: "https://ns.rdf.link/site/imageDescription",
+    link: "https://ns.rdf.link/site/link",
     logo: "https://ns.rdf.link/site/logo",
     notFoundPage: "https://ns.rdf.link/site/notFoundPage",
     page: "https://ns.rdf.link/site/page",

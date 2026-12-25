@@ -12,7 +12,7 @@ describe("RDF Link vocabularies", async () => {
         assert.equal(Object.keys(PAGE).length, 52);
     })
 
-    it("SITE has 26 terms", () => {
-        assert.equal(Object.keys(SITE).length, 26);
+    it("SITE has 27 terms", () => {
+        assert.equal(Object.keys(SITE).length, 27);
     })
 })
