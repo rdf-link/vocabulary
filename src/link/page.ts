@@ -57,6 +57,7 @@ export const PAGE = {
     series: "https://ns.rdf.link/page/series",
     status: "https://ns.rdf.link/page/status",
     tag: "https://ns.rdf.link/page/tag",
+    template: "https://ns.rdf.link/page/template",
     title: "https://ns.rdf.link/page/title",
     translation: "https://ns.rdf.link/page/translation",
     url: "https://ns.rdf.link/page/url",

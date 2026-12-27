@@ -227,7 +227,7 @@ describe("NS", async () => {
     it("has PAGE vocabulary", () => {
         assert.equal(NS.PAGE.iri, "https://ns.rdf.link/page/");
         assert.equal(NS.PAGE.prefix, "page");
-        assert.equal(Object.keys(NS.PAGE.terms).length, 63);
+        assert.equal(Object.keys(NS.PAGE.terms).length, 64);
     })
 
     it("has SITE vocabulary", () => {

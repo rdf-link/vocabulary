@@ -18,7 +18,7 @@ describe("@rdf-link/vocabulary", async () => {
     it("exports link vocabularies", () => {
         assert.equal(Object.keys(FILE).length, 24);
         assert.equal(Object.keys(ONTOLOGY).length, 29);
-        assert.equal(Object.keys(PAGE).length, 63);
+        assert.equal(Object.keys(PAGE).length, 64);
         assert.equal(Object.keys(SITE).length, 27);
         assert.equal(Object.keys(VALIDATION).length, 8);
     })

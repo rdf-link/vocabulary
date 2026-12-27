@@ -1,14 +1,13 @@
 // RDF Link site vocabulary
 export const SITE = {
     // Classes
-    Defaults: "https://ns.rdf.link/site/Defaults",
+    PageDefaults: "https://ns.rdf.link/site/PageDefaults",
     Site: "https://ns.rdf.link/site/Site",
     // Properties
     asset: "https://ns.rdf.link/site/asset",
     author: "https://ns.rdf.link/site/author",
     codeLicense: "https://ns.rdf.link/site/codeLicense",
     copyrightNotice: "https://ns.rdf.link/site/copyrightNotice",
-    defaults: "https://ns.rdf.link/site/defaults",
     description: "https://ns.rdf.link/site/description",
     favicon: "https://ns.rdf.link/site/favicon",
     feed: "https://ns.rdf.link/site/feed",
@@ -19,8 +18,9 @@ export const SITE = {
     link: "https://ns.rdf.link/site/link",
     logo: "https://ns.rdf.link/site/logo",
     notFoundPage: "https://ns.rdf.link/site/notFoundPage",
+    override: "https://ns.rdf.link/site/override",
     page: "https://ns.rdf.link/site/page",
-    pageType: "https://ns.rdf.link/site/pageType",
+    pageDefaults: "https://ns.rdf.link/site/pageDefaults",
     repository: "https://ns.rdf.link/site/repository",
     robots: "https://ns.rdf.link/site/robots",
     searchFilter: "https://ns.rdf.link/site/searchFilter",
