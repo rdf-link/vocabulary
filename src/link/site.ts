@@ -4,12 +4,12 @@ export const SITE = {
     Defaults: "https://ns.rdf.link/site/Defaults",
     Site: "https://ns.rdf.link/site/Site",
     // Properties
+    asset: "https://ns.rdf.link/site/asset",
     author: "https://ns.rdf.link/site/author",
     codeLicense: "https://ns.rdf.link/site/codeLicense",
     copyrightNotice: "https://ns.rdf.link/site/copyrightNotice",
     defaults: "https://ns.rdf.link/site/defaults",
     description: "https://ns.rdf.link/site/description",
-    disallowedUserAgent: "https://ns.rdf.link/site/disallowedUserAgent",
     favicon: "https://ns.rdf.link/site/favicon",
     feed: "https://ns.rdf.link/site/feed",
     footerNavigation: "https://ns.rdf.link/site/footerNavigation",

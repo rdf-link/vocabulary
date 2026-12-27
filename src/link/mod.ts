@@ -1,3 +1,4 @@
+export * from "./file.js";
 export * from "./ontology.js";
 export * from "./page.js";
 export * from "./site.js";
