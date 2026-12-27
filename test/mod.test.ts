@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DOAP, DPROD, GEO, FILE, ONTOLOGY, PAGE, SITE, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DCMITYPE, DOAP, DPROD, GEO, FILE, ONTOLOGY, PAGE, SITE, VALIDATION, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 68);
+        assert.equal(Object.keys(NS).length, 70);
     })
 
     it("exports core vocabularies", () => {
@@ -20,13 +20,15 @@ describe("@rdf-link/vocabulary", async () => {
         assert.equal(Object.keys(ONTOLOGY).length, 29);
         assert.equal(Object.keys(PAGE).length, 63);
         assert.equal(Object.keys(SITE).length, 27);
+        assert.equal(Object.keys(VALIDATION).length, 8);
     })
 
     it("export other vocabularies", () => {
-        assert.equal(Object.keys(FOAF).length, 17);
+        assert.equal(Object.keys(FOAF).length, 18);
         assert.equal(Object.keys(BIBO).length, 137);
         assert.equal(Object.keys(CC).length, 29);
         assert.equal(Object.keys(DC).length, 98);
+        assert.equal(Object.keys(DCMITYPE).length, 12);
         assert.equal(Object.keys(DOAP).length, 56);
         assert.equal(Object.keys(DPROD).length, 19);
         assert.equal(Object.keys(GEO).length, 65);

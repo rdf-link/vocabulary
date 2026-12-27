@@ -41,7 +41,7 @@ describe("NS", async () => {
     it("has FOAF vocabulary", () => {
         assert.equal(NS.FOAF.iri, "http://xmlns.com/foaf/0.1/");
         assert.equal(NS.FOAF.prefix, "foaf");
-        assert.equal(Object.keys(NS.FOAF.terms).length, 17);
+        assert.equal(Object.keys(NS.FOAF.terms).length, 18);
     })
 
     it("has ACL vocabulary", () => {
@@ -194,6 +194,12 @@ describe("NS", async () => {
         assert.equal(Object.keys(NS.DC.terms).length, 98);
     })
 
+    it("has DCMITYPE vocabulary", () => {
+        assert.equal(NS.DCMITYPE.iri, "http://purl.org/dc/dcmitype/");
+        assert.equal(NS.DCMITYPE.prefix, "dcmitype");
+        assert.equal(Object.keys(NS.DCMITYPE.terms).length, 12);
+    })
+
     it("has DOAP vocabulary", () => {
         assert.equal(NS.DOAP.iri, "http://usefulinc.com/ns/doap#");
         assert.equal(NS.DOAP.prefix, "doap");
@@ -228,6 +234,12 @@ describe("NS", async () => {
         assert.equal(NS.SITE.iri, "https://ns.rdf.link/site/");
         assert.equal(NS.SITE.prefix, "site");
         assert.equal(Object.keys(NS.SITE.terms).length, 27);
+    })
+
+    it("has VALIDATION vocabulary", () => {
+        assert.equal(NS.VALIDATION.iri, "https://ns.rdf.link/validation/");
+        assert.equal(NS.VALIDATION.prefix, "validation");
+        assert.equal(Object.keys(NS.VALIDATION.terms).length, 8);
     })
 
     it("has FORMATS vocabulary", () => {
