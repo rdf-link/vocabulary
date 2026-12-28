@@ -1,6 +1,6 @@
 {
   "name": "@rdf-link/vocabulary",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "description": "RDF vocabularies",
   "type": "module",
   "exports": {
