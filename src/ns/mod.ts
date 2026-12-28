@@ -30,6 +30,7 @@ export * from "./ontology.js";
 export * from "./org.js";
 export * from "./owl.js";
 export * from "./page.js";
+export * from "./resource.js";
 export * from "./prof.js";
 export * from "./prov.js";
 export * from "./qb.js";

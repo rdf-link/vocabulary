@@ -7,7 +7,6 @@ export const FILE = {
     extension: "https://ns.rdf.link/file/extension",
     format: "https://ns.rdf.link/file/format",
     mediaType: "https://ns.rdf.link/file/mediaType",
-    url: "https://ns.rdf.link/file/url",
     // Individuals
     Css: "https://ns.rdf.link/file/Css",
     Gif: "https://ns.rdf.link/file/Gif",

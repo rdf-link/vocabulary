@@ -215,7 +215,7 @@ describe("NS", async () => {
     it("has FILE vocabulary", () => {
         assert.equal(NS.FILE.iri, "https://ns.rdf.link/file/");
         assert.equal(NS.FILE.prefix, "file");
-        assert.equal(Object.keys(NS.FILE.terms).length, 24);
+        assert.equal(Object.keys(NS.FILE.terms).length, 23);
     })
 
     it("has ONTOLOGY vocabulary", () => {
@@ -227,13 +227,19 @@ describe("NS", async () => {
     it("has PAGE vocabulary", () => {
         assert.equal(NS.PAGE.iri, "https://ns.rdf.link/page/");
         assert.equal(NS.PAGE.prefix, "page");
-        assert.equal(Object.keys(NS.PAGE.terms).length, 64);
+        assert.equal(Object.keys(NS.PAGE.terms).length, 48);
+    })
+
+    it("has RESOURCE vocabulary", () => {
+        assert.equal(NS.RESOURCE.iri, "https://ns.rdf.link/resource/");
+        assert.equal(NS.RESOURCE.prefix, "resource");
+        assert.equal(Object.keys(NS.RESOURCE.terms).length, 31);
     })
 
     it("has SITE vocabulary", () => {
         assert.equal(NS.SITE.iri, "https://ns.rdf.link/site/");
         assert.equal(NS.SITE.prefix, "site");
-        assert.equal(Object.keys(NS.SITE.terms).length, 27);
+        assert.equal(Object.keys(NS.SITE.terms).length, 23);
     })
 
     it("has VALIDATION vocabulary", () => {

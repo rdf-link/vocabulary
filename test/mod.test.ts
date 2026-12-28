@@ -1,11 +1,11 @@
 import assert from "node:assert";
 import { describe, it } from "node:test";
 
-import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DCMITYPE, DOAP, DPROD, GEO, FILE, ONTOLOGY, PAGE, SITE, VALIDATION, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
+import { NS, RDF, RDFS, OWL, XSD, FOAF, SKOS, SKOSXL, VCARD, VOID, VS, ACL, ACP, ADMS, AS, BSL, CRED, CSVW, DCAT, DID, DQV, EARL, BIBO, CC, DC, DCMITYPE, DOAP, DPROD, GEO, FILE, ONTOLOGY, PAGE, RESOURCE, SITE, VALIDATION, RML, SCHEMA, SDMX, SDMX_ATTRIBUTE, SDMX_CODE, SDMX_CONCEPT, SDMX_DIMENSION, SDMX_MEASURE, SDMX_METADATA, SDMX_SUBJECT, SF, SPDX, VANN, FORMATS, GEOP, HYDRA, LDP, LOCN, MF, OA, ODRL, ORG, PROF, PROV, QB, RR, SD, SEC, SHACL, SHT, SOLID, SOSA, SPACE, SRLT, SSN, SSN_SYSTEM, TIME, DATATYPE, DEFAULT_DATATYPE } from "@rdf-link/vocabulary";
 
 describe("@rdf-link/vocabulary", async () => {
     it("exports NS", () => {
-        assert.equal(Object.keys(NS).length, 70);
+        assert.equal(Object.keys(NS).length, 71);
     })
 
     it("exports core vocabularies", () => {
@@ -16,10 +16,11 @@ describe("@rdf-link/vocabulary", async () => {
     })
 
     it("exports link vocabularies", () => {
-        assert.equal(Object.keys(FILE).length, 24);
+        assert.equal(Object.keys(FILE).length, 23);
         assert.equal(Object.keys(ONTOLOGY).length, 29);
-        assert.equal(Object.keys(PAGE).length, 64);
-        assert.equal(Object.keys(SITE).length, 27);
+        assert.equal(Object.keys(PAGE).length, 48);
+        assert.equal(Object.keys(RESOURCE).length, 31);
+        assert.equal(Object.keys(SITE).length, 23);
         assert.equal(Object.keys(VALIDATION).length, 8);
     })
 

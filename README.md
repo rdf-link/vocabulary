@@ -24,11 +24,12 @@ The `link` module contains the RDF Link vocabularies:
 - FILE, the RDF Link file vocabulary for describing files and their formats;
 - ONTOLOGY, the RDF Link ontology vocabulary;
 - PAGE, the RDF Link page vocabulary for describing web pages, such as in their front matter;
+- RESOURCE, the RDF Link resource vocabulary for what resources have in common, such as identifiers, addresses, dates, titles, languages, references and versions;
 - SITE, the RDF Link site vocabulary for describing websites, such as in their configuration;
 - VALIDATION, the RDF Link validation vocabulary for describing data validation tests.
 
 ```ts
-import { FILE, ONTOLOGY, PAGE, SITE, VALIDATION } from "@rdf-link/vocabulary/link";
+import { FILE, ONTOLOGY, PAGE, RESOURCE, SITE, VALIDATION } from "@rdf-link/vocabulary/link";
 
 // Logs: https://ns.rdf.link/ontology/Ontology
 console.log(ONTOLOGY.Ontology);
