@@ -20,8 +20,8 @@ describe("RDF Link vocabularies", async () => {
         assert.equal(Object.keys(RESOURCE).length, 31);
     })
 
-    it("SITE has 23 terms", () => {
-        assert.equal(Object.keys(SITE).length, 23);
+    it("SITE has 24 terms", () => {
+        assert.equal(Object.keys(SITE).length, 24);
     })
 
     it("VALIDATION has 8 terms", () => {

@@ -20,6 +20,7 @@ export const SITE = {
     page: "https://ns.rdf.link/site/page",
     reference: "https://ns.rdf.link/site/reference",
     robots: "https://ns.rdf.link/site/robots",
+    script: "https://ns.rdf.link/site/script",
     searchFilter: "https://ns.rdf.link/site/searchFilter",
     stylesheet: "https://ns.rdf.link/site/stylesheet",
     themeColor: "https://ns.rdf.link/site/themeColor",

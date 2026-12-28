@@ -239,7 +239,7 @@ describe("NS", async () => {
     it("has SITE vocabulary", () => {
         assert.equal(NS.SITE.iri, "https://ns.rdf.link/site/");
         assert.equal(NS.SITE.prefix, "site");
-        assert.equal(Object.keys(NS.SITE.terms).length, 23);
+        assert.equal(Object.keys(NS.SITE.terms).length, 24);
     })
 
     it("has VALIDATION vocabulary", () => {
